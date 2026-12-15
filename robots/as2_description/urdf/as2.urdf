@@ -32,7 +32,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/base_link.STL" />
+          filename="../meshes/base_link.glb" />
       </geometry>
       <material
         name="">
@@ -81,7 +81,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FL_hip.STL" />
+          filename="../meshes/FL_hip.glb" />
       </geometry>
       <material
         name="">
@@ -131,7 +131,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FL_thigh.STL" />
+          filename="../meshes/FL_thigh.glb" />
       </geometry>
       <material
         name="">
@@ -198,7 +198,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FL_calf.STL" />
+          filename="../meshes/FL_calf.glb" />
       </geometry>
       <material
         name="">
@@ -265,7 +265,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FL_foot.STL" />
+          filename="../meshes/FL_foot.glb" />
       </geometry>
       <material
         name="">
@@ -315,7 +315,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR_hip.STL" />
+          filename="../meshes/FR_hip.glb" />
       </geometry>
       <material
         name="">
@@ -364,7 +364,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR_thigh.STL" />
+          filename="../meshes/FR_thigh.glb" />
       </geometry>
       <material
         name="">
@@ -431,7 +431,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR_calf.STL" />
+          filename="../meshes/FR_calf.glb" />
       </geometry>
       <material
         name="">
@@ -498,7 +498,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR_foot.STL" />
+          filename="../meshes/FR_foot.glb" />
       </geometry>
       <material
         name="">
@@ -548,7 +548,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/RL_hip.STL" />
+          filename="../meshes/RL_hip.glb" />
       </geometry>
       <material
         name="">
@@ -597,7 +597,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/RL_thigh.STL" />
+          filename="../meshes/RL_thigh.glb" />
       </geometry>
       <material
         name="">
@@ -664,7 +664,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/RL_calf.STL" />
+          filename="../meshes/RL_calf.glb" />
       </geometry>
       <material
         name="">
@@ -731,7 +731,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/RL_foot.STL" />
+          filename="../meshes/RL_foot.glb" />
       </geometry>
       <material
         name="">
@@ -781,7 +781,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/RR_hip.STL" />
+          filename="../meshes/RR_hip.glb" />
       </geometry>
       <material
         name="">
@@ -830,7 +830,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/RR_thigh.STL" />
+          filename="../meshes/RR_thigh.glb" />
       </geometry>
       <material
         name="">
@@ -897,7 +897,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/RR_calf.STL" />
+          filename="../meshes/RR_calf.glb" />
       </geometry>
       <material
         name="">
@@ -964,7 +964,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/RR_foot.STL" />
+          filename="../meshes/RR_foot.glb" />
       </geometry>
       <material
         name="">
