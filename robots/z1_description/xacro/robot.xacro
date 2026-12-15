@@ -20,7 +20,7 @@
         <visual>
             <origin rpy="0 0 0" xyz="0 0 0"/>
             <geometry>
-                <mesh filename="package://z1_description/meshes/visual/z1_Link00.dae" scale="1 1 1"/>
+                <mesh filename="package://z1_description/meshes/visual/z1_Link00.glb" scale="1 1 1"/>
             </geometry>
         </visual>
         <collision>
@@ -52,7 +52,7 @@
         <visual>
             <origin rpy="0 0 0" xyz="0 0 0"/>
             <geometry>
-                <mesh filename="package://z1_description/meshes/visual/z1_Link01.dae" scale="1 1 1"/>
+                <mesh filename="package://z1_description/meshes/visual/z1_Link01.glb" scale="1 1 1"/>
             </geometry>
         </visual>
         <inertial>
@@ -78,7 +78,7 @@
         <visual>
             <origin rpy="0 0 0" xyz="0 0 0"/>
             <geometry>
-                <mesh filename="package://z1_description/meshes/visual/z1_Link02.dae" scale="1 1 1"/>
+                <mesh filename="package://z1_description/meshes/visual/z1_Link02.glb" scale="1 1 1"/>
             </geometry>
         </visual>
         <collision>
@@ -122,7 +122,7 @@
         <visual>
             <origin rpy="0 0 0" xyz="0 0 0"/>
             <geometry>
-                <mesh filename="package://z1_description/meshes/visual/z1_Link03.dae" scale="1 1 1"/>
+                <mesh filename="package://z1_description/meshes/visual/z1_Link03.glb" scale="1 1 1"/>
             </geometry>
         </visual>
         <collision>
@@ -160,7 +160,7 @@
         <visual>
             <origin rpy="0 0 0" xyz="0 0 0"/>
             <geometry>
-                <mesh filename="package://z1_description/meshes/visual/z1_Link04.dae" scale="1 1 1"/>
+                <mesh filename="package://z1_description/meshes/visual/z1_Link04.glb" scale="1 1 1"/>
             </geometry>
         </visual>
         <collision>
@@ -192,7 +192,7 @@
         <visual>
             <origin rpy="0 0 0" xyz="0 0 0"/>
             <geometry>
-                <mesh filename="package://z1_description/meshes/visual/z1_Link05.dae" scale="1 1 1"/>
+                <mesh filename="package://z1_description/meshes/visual/z1_Link05.glb" scale="1 1 1"/>
             </geometry>
         </visual>
         <inertial>
@@ -218,7 +218,7 @@
         <visual>
             <origin rpy="0 0 0" xyz="0 0 0"/>
             <geometry>
-                <mesh filename="package://z1_description/meshes/visual/z1_Link06.dae" scale="1 1 1"/>
+                <mesh filename="package://z1_description/meshes/visual/z1_Link06.glb" scale="1 1 1"/>
             </geometry>
         </visual>
         <collision>
