@@ -63,7 +63,7 @@
                     <origin rpy="${PI} ${PI} 0" xyz="0 0 0"/>
                 </xacro:if>
                 <geometry>
-                    <mesh filename="package://b1_description/meshes/hipb.dae" scale="1 1 1"/>
+                    <mesh filename="package://b1_description/meshes/hipb.glb" scale="1 1 1"/>
                 </geometry>
                 <material name="orange"/>
             </visual>
@@ -138,10 +138,10 @@
                 <origin rpy="0 0 0" xyz="0 0 0"/>
                 <geometry>
                     <xacro:if value="${mirror_dae == True}">
-                        <mesh filename="package://b1_description/meshes/thighb.dae" scale="1 1 1"/>
+                        <mesh filename="package://b1_description/meshes/thighb.glb" scale="1 1 1"/>
                     </xacro:if>
                     <xacro:if value="${mirror_dae == False}">
-                        <mesh filename="package://b1_description/meshes/thigh_mirrorb.dae" scale="1 1 1"/>
+                        <mesh filename="package://b1_description/meshes/thigh_mirrorb.glb" scale="1 1 1"/>
                     </xacro:if>
                 </geometry>
                 <material name="orange"/>
@@ -210,7 +210,7 @@
             <visual>
                 <origin rpy="0 0 0" xyz="0 0 0"/>
                 <geometry>
-                    <mesh filename="package://b1_description/meshes/calfb.dae" scale="1 1 1"/>
+                    <mesh filename="package://b1_description/meshes/calfb.glb" scale="1 1 1"/>
                 </geometry>
                 <material name="orange"/>
             </visual>
