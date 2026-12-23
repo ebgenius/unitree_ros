@@ -604,4 +604,11 @@
     <axis xyz="0 0 1"/>
     <limit lower="0" upper="1.3963" effort="0" velocity="2.7925"/>
   </joint>
+  <!-- Where the hand mounts: on its rear face, at the centre of its four bosses, z towards the fingers, to lay on a robot's flange (tool0) -->
+  <link name="dex5_right_mount"/>
+  <joint name="dex5_right_mount_joint" type="fixed">
+    <origin xyz="0.023 -0.0137 0.0383" rpy="1.5707963 0 0"/>
+    <parent link="dex5_right_mount"/>
+    <child link="base_link00"/>
+  </joint>
 </robot>

@@ -223,4 +223,11 @@
       </geometry>
     </collision>
   </link>
+  <!-- Where the hand mounts: on its rear face, z towards the fingers, to lay on a robot's flange (tool0) -->
+  <link name="right_hand_mount"/>
+  <joint name="right_hand_mount_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 -1.5707963 0"/>
+    <parent link="right_hand_mount"/>
+    <child link="right_hand_palm_link"/>
+  </joint>
 </robot>
