@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+
+<!-- The Z1's gripper on its own, to mount on tool0 -->
+<robot name="z1_gripper" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:include filename="$(find z1_description)/xacro/const.xacro"/>
+    <xacro:include filename="$(find z1_description)/xacro/transmission.xacro"/>
+    <xacro:include filename="$(find z1_description)/xacro/gripper.xacro"/>
+
+    <!-- Laid onto the arm's tool0: on the mounting face, z towards the jaws -->
+    <link name="z1_gripper_mount"/>
+
+    <xacro:z1_gripper parent="z1_gripper_mount" xyz="0 0 0" rpy="0 ${-PI/2.0} 0"/>
+
+    <!-- Between the tips of the closed jaws, measured on the meshes: z out, the jaw moves along y -->
+    <link name="z1_gripper_tcp"/>
+
+    <joint name="z1_gripper_tcp_joint" type="fixed">
+        <origin rpy="${PI/2.0} 0 ${PI/2.0}" xyz="0.149 0 -0.009"/>
+        <parent link="gripperStator"/>
+        <child link="z1_gripper_tcp"/>
+    </joint>
+
+</robot>

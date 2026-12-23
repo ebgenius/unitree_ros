@@ -12,4 +12,6 @@
   <build_export_depend>xacro</build_export_depend>
   <exec_depend>urdf</exec_depend>
   <exec_depend>xacro</exec_depend>
+  <exec_depend>aliengo_description</exec_depend>
+  <exec_depend>z1_description</exec_depend>
 </package>
