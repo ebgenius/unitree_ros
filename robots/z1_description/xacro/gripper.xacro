@@ -4,7 +4,7 @@
 
     <!-- The Z1's gripper. Uses const.xacro and transmission.xacro, which the including file must include too -->
     <xacro:macro name="z1_gripper" params="parent xyz rpy">
-        <joint name="gripperStator" type="fixed">
+        <joint name="gripperStator_joint" type="fixed">
             <origin rpy="${rpy}" xyz="${xyz}"/>
             <parent link="${parent}"/>
             <child link="gripperStator"/>

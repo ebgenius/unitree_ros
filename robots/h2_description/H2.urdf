@@ -509,7 +509,7 @@
 
   <!-- camera -->
   <link name="camera"></link>
-  <joint name="camera" type="fixed">
+  <joint name="camera_joint" type="fixed">
     <origin xyz="0.08667 0.03 0.0099" rpy="0 0 0"/>
     <parent link="head_yaw_link"/>
     <child link="camera"/>
