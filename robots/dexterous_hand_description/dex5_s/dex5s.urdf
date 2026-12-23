@@ -1275,4 +1275,11 @@
     <child link="right_imu_link"/>
     <axis xyz="0 0 0"/>
   </joint>
+  <!-- Where the hand mounts: on its rear face, z towards the fingers, to lay on a robot's flange (tool0) -->
+  <link name="dex5s_mount"/>
+  <joint name="dex5s_mount_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+    <parent link="dex5s_mount"/>
+    <child link="right_palm_link"/>
+  </joint>
 </robot>
