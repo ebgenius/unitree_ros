@@ -2,7 +2,7 @@
 
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
 
-    <!-- The Z1's gripper. Needs const.xacro and transmission.xacro included first -->
+    <!-- The Z1's gripper. Uses const.xacro and transmission.xacro, which the including file must include too -->
     <xacro:macro name="z1_gripper" params="parent xyz rpy">
         <joint name="gripperStator" type="fixed">
             <origin rpy="${rpy}" xyz="${xyz}"/>
@@ -27,7 +27,7 @@
                 <inertia
                     ixx="${GripperStator_Ixx}" ixy="${GripperStator_Ixy}" ixz="${GripperStator_Ixz}"
                     iyy="${GripperStator_Iyy}" iyz="${GripperStator_Iyz}"
-                    izz="${GripperStator_Izz}"/> 
+                    izz="${GripperStator_Izz}"/>
             </inertial>
         </link>
 
@@ -57,7 +57,7 @@
                 <inertia
                     ixx="${GripperMover_Ixx}" ixy="${GripperMover_Ixy}" ixz="${GripperMover_Ixz}"
                     iyy="${GripperMover_Iyy}" iyz="${GripperMover_Iyz}"
-                    izz="${GripperMover_Izz}"/> 
+                    izz="${GripperMover_Izz}"/>
             </inertial>
         </link>
 
