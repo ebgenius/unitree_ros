@@ -14,7 +14,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/pelvis_link.STL"/>
+        <mesh filename="meshes/pelvis_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -34,7 +34,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/waist_yaw_link.STL"/>
+        <mesh filename="meshes/waist_yaw_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -61,7 +61,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_pitch_link.STL"/>
+        <mesh filename="meshes/left_shoulder_pitch_link.glb"/>
       </geometry>
       <material name="dark_gray"/>
     </visual>
@@ -88,7 +88,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_roll_link.STL"/>
+        <mesh filename="meshes/left_shoulder_roll_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -115,7 +115,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_yaw_link.STL"/>
+        <mesh filename="meshes/left_shoulder_yaw_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -142,7 +142,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_elbow_link.STL"/>
+        <mesh filename="meshes/left_elbow_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -169,7 +169,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_wrist_roll_link.STL"/>
+        <mesh filename="meshes/left_wrist_roll_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -196,7 +196,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_pitch_link.STL"/>
+        <mesh filename="meshes/right_shoulder_pitch_link.glb"/>
       </geometry>
       <material name="dark_gray"/>
     </visual>
@@ -223,7 +223,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_roll_link.STL"/>
+        <mesh filename="meshes/right_shoulder_roll_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -250,7 +250,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_yaw_link.STL"/>
+        <mesh filename="meshes/right_shoulder_yaw_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -277,7 +277,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_elbow_link.STL"/>
+        <mesh filename="meshes/right_elbow_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -304,7 +304,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_wrist_roll_link.STL"/>
+        <mesh filename="meshes/right_wrist_roll_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -331,7 +331,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/head_pitch_link.STL"/>
+        <mesh filename="meshes/head_pitch_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -358,7 +358,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/head_yaw_link.STL"/>
+        <mesh filename="meshes/head_yaw_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
@@ -385,7 +385,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/camera_link.STL"/>
+        <mesh filename="meshes/camera_link.glb"/>
       </geometry>
       <material name="silvery"/>
     </visual>
