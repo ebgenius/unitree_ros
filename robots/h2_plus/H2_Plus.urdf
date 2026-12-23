@@ -18,7 +18,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/pelvis.dae"/>
+        <mesh filename="meshes/pelvis.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -42,7 +42,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_hip_pitch_link.dae"/>
+        <mesh filename="meshes/left_hip_pitch_link.glb"/>
       </geometry>
       <material name="ID2"/>
     </visual>
@@ -69,7 +69,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_hip_roll_link.dae"/>
+        <mesh filename="meshes/left_hip_roll_link.glb"/>
       </geometry>
       <material name="ID2"/>
     </visual>
@@ -96,7 +96,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_hip_yaw_link.dae"/>
+        <mesh filename="meshes/left_hip_yaw_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -124,7 +124,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_knee_link.dae"/>
+        <mesh filename="meshes/left_knee_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -152,7 +152,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_ankle_roll_link.dae"/>
+        <mesh filename="meshes/left_ankle_roll_link.glb"/>
       </geometry>
       <material name="ID2"/>
     </visual>
@@ -179,7 +179,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_ankle_pitch_link.dae"/>
+        <mesh filename="meshes/left_ankle_pitch_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -207,7 +207,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_hip_pitch_link.dae"/>
+        <mesh filename="meshes/right_hip_pitch_link.glb"/>
       </geometry>
       <material name="ID2"/>
     </visual>
@@ -234,7 +234,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_hip_roll_link.dae"/>
+        <mesh filename="meshes/right_hip_roll_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -262,7 +262,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_hip_yaw_link.dae"/>
+        <mesh filename="meshes/right_hip_yaw_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -290,7 +290,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_knee_link.dae"/>
+        <mesh filename="meshes/right_knee_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -318,7 +318,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_ankle_roll_link.dae"/>
+        <mesh filename="meshes/right_ankle_roll_link.glb"/>
       </geometry>
       <material name="ID2"/>
     </visual>
@@ -345,7 +345,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_ankle_pitch_link.dae"/>
+        <mesh filename="meshes/right_ankle_pitch_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -376,7 +376,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/waist_yaw_link.dae"/>
+        <mesh filename="meshes/waist_yaw_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -404,7 +404,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/waist_roll_link.dae"/>
+        <mesh filename="meshes/waist_roll_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -432,7 +432,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/torso_link.dae"/>
+        <mesh filename="meshes/torso_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -463,7 +463,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/head_pitch_link.dae"/>
+        <mesh filename="meshes/head_pitch_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -491,7 +491,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/head_yaw_link.dae"/>
+        <mesh filename="meshes/head_yaw_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -524,7 +524,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_pitch_link.dae"/>
+        <mesh filename="meshes/left_shoulder_pitch_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -552,7 +552,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_roll_link.dae"/>
+        <mesh filename="meshes/left_shoulder_roll_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -580,7 +580,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_yaw_link.dae"/>
+        <mesh filename="meshes/left_shoulder_yaw_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -608,7 +608,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_elbow_link.dae"/>
+        <mesh filename="meshes/left_elbow_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -636,7 +636,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_wrist_roll_link.dae"/>
+        <mesh filename="meshes/left_wrist_roll_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -664,7 +664,7 @@
     <visual>
       <origin xyz="-0.041013 0 -0.001" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_wrist_pitch_link.dae"/>
+        <mesh filename="meshes/left_wrist_pitch_link.glb"/>
       </geometry>
       <material name="DefaultMaterial-fx"/>
     </visual>
@@ -691,7 +691,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_wrist_yaw_link.dae"/>
+        <mesh filename="meshes/left_wrist_yaw_link.glb"/>
       </geometry>
       <material name="DefaultMaterial-fx"/>
     </visual>
@@ -756,7 +756,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_hand_C_MC_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_hand_C_MC_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -794,7 +794,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_thumb_CMC_VL.STL" />
+        <mesh filename="meshes/left_sharpa/left_thumb_CMC_VL.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -834,7 +834,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_thumb_MC_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_thumb_MC_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -882,7 +882,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_thumb_MCP_VL_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_thumb_MCP_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -921,7 +921,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_thumb_PP_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_thumb_PP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -969,7 +969,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/DP_Visual_HB1_TH.STL" />
+        <mesh filename="meshes/left_sharpa/DP_Visual_HB1_TH.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1017,7 +1017,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/elastomer_HB1_TH.STL" />
+        <mesh filename="meshes/left_sharpa/elastomer_HB1_TH.glb" />
       </geometry>
       <material name="">
         <color rgba="0.2 1 0.2 1" />
@@ -1090,7 +1090,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_MCP_VL_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_MCP_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1139,7 +1139,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_PP_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_PP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1187,7 +1187,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_MP_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_MP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1235,7 +1235,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/DP_visual_HB1_4F.STL" />
+        <mesh filename="meshes/left_sharpa/DP_visual_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1283,7 +1283,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/elastomer_HB1_4F.STL" />
+        <mesh filename="meshes/left_sharpa/elastomer_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.2 1 0.2 1" />
@@ -1356,7 +1356,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_MCP_VL_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_MCP_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1404,7 +1404,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_PP_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_PP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1452,7 +1452,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_MP_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_MP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1500,7 +1500,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/DP_visual_HB1_4F.STL" />
+        <mesh filename="meshes/left_sharpa/DP_visual_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1548,7 +1548,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/elastomer_HB1_4F.STL" />
+        <mesh filename="meshes/left_sharpa/elastomer_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.2 1 0.2 1" />
@@ -1621,7 +1621,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_MCP_VL_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_MCP_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1669,7 +1669,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_PP_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_PP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1717,7 +1717,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_MP_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_MP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1765,7 +1765,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/DP_visual_HB1_4F.STL" />
+        <mesh filename="meshes/left_sharpa/DP_visual_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1813,7 +1813,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/elastomer_HB1_4F.STL" />
+        <mesh filename="meshes/left_sharpa/elastomer_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.2 1 0.2 1" />
@@ -1886,7 +1886,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_pinky_MC_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_pinky_MC_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1934,7 +1934,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_MCP_VL_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_MCP_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -1982,7 +1982,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_PP_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_PP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2030,7 +2030,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/left_MP_visual.STL" />
+        <mesh filename="meshes/left_sharpa/left_MP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2078,7 +2078,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/DP_visual_HB1_4F.STL" />
+        <mesh filename="meshes/left_sharpa/DP_visual_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2126,7 +2126,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/left_sharpa/elastomer_HB1_4F.STL" />
+        <mesh filename="meshes/left_sharpa/elastomer_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.2 1 0.2 1" />
@@ -2186,7 +2186,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_pitch_link.dae"/>
+        <mesh filename="meshes/right_shoulder_pitch_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -2214,7 +2214,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_roll_link.dae"/>
+        <mesh filename="meshes/right_shoulder_roll_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -2242,7 +2242,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_yaw_link.dae"/>
+        <mesh filename="meshes/right_shoulder_yaw_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -2270,7 +2270,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_elbow_link.dae"/>
+        <mesh filename="meshes/right_elbow_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -2298,7 +2298,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_wrist_roll_link.dae"/>
+        <mesh filename="meshes/right_wrist_roll_link.glb"/>
       </geometry>
       <material name="ID2"/>
       <material name="ID4"/>
@@ -2326,7 +2326,7 @@
     <visual>
       <origin xyz="-0.041013 0 -0.001" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_wrist_pitch_link.dae"/>
+        <mesh filename="meshes/right_wrist_pitch_link.glb"/>
       </geometry>
       <material name="DefaultMaterial-fx"/>
     </visual>
@@ -2353,7 +2353,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_wrist_yaw_link.dae"/>
+        <mesh filename="meshes/right_wrist_yaw_link.glb"/>
       </geometry>
       <material name="DefaultMaterial-fx"/>
     </visual>
@@ -2398,7 +2398,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_hand_C_MC_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_hand_C_MC_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2436,7 +2436,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_thumb_CMC_VL_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_thumb_CMC_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2475,7 +2475,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_thumb_MC_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_thumb_MC_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2523,7 +2523,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_thumb_MCP_VL_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_thumb_MCP_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2562,7 +2562,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_thumb_PP_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_thumb_PP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2610,7 +2610,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/DP_Visual_HB1_TH.STL" />
+        <mesh filename="meshes/right_sharpa/DP_Visual_HB1_TH.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2658,7 +2658,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/elastomer_HB1_TH.STL" />
+        <mesh filename="meshes/right_sharpa/elastomer_HB1_TH.glb" />
       </geometry>
       <material name="">
         <color rgba="0.2 1 0.2 1" />
@@ -2731,7 +2731,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_MCP_VL_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_MCP_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2779,7 +2779,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_PP_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_PP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2827,7 +2827,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_MP_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_MP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2875,7 +2875,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/DP_visual_HB1_4F.STL" />
+        <mesh filename="meshes/right_sharpa/DP_visual_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -2923,7 +2923,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/elastomer_HB1_4F.STL" />
+        <mesh filename="meshes/right_sharpa/elastomer_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.2 1 0.2 1" />
@@ -2996,7 +2996,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_MCP_VL_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_MCP_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3044,7 +3044,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_PP_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_PP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3092,7 +3092,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_MP_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_MP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3140,7 +3140,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/DP_visual_HB1_4F.STL" />
+        <mesh filename="meshes/right_sharpa/DP_visual_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3188,7 +3188,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/elastomer_HB1_4F.STL" />
+        <mesh filename="meshes/right_sharpa/elastomer_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.2 1 0.2 1" />
@@ -3261,7 +3261,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_MCP_VL_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_MCP_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3309,7 +3309,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_PP_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_PP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3357,7 +3357,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_MP_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_MP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3405,7 +3405,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/DP_visual_HB1_4F.STL" />
+        <mesh filename="meshes/right_sharpa/DP_visual_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3453,7 +3453,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/elastomer_HB1_4F.STL" />
+        <mesh filename="meshes/right_sharpa/elastomer_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.2 1 0.2 1" />
@@ -3526,7 +3526,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_pinky_MC_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_pinky_MC_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3574,7 +3574,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_MCP_VL_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_MCP_VL_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3622,7 +3622,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_PP_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_PP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3670,7 +3670,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/right_MP_visual.STL" />
+        <mesh filename="meshes/right_sharpa/right_MP_visual.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3718,7 +3718,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/DP_visual_HB1_4F.STL" />
+        <mesh filename="meshes/right_sharpa/DP_visual_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1" />
@@ -3766,7 +3766,7 @@
         rpy="0 0 0"
       />
       <geometry>
-        <mesh filename="meshes/right_sharpa/elastomer_HB1_4F.STL" />
+        <mesh filename="meshes/right_sharpa/elastomer_HB1_4F.glb" />
       </geometry>
       <material name="">
         <color rgba="0.1 1 0.2 1" />

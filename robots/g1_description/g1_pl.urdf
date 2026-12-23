@@ -26,7 +26,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/pelvis_ver0529.STL"/>
+        <mesh filename="meshes/pelvis_ver0529.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -42,7 +42,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_hip_pitch_link.STL"/>
+        <mesh filename="meshes/left_hip_pitch_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -69,7 +69,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_hip_roll_link.STL"/>
+        <mesh filename="meshes/left_hip_roll_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -96,7 +96,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_hip_yaw_link.STL"/>
+        <mesh filename="meshes/left_hip_yaw_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -123,7 +123,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_knee_link.STL"/>
+        <mesh filename="meshes/left_knee_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -150,7 +150,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_ankle_pitch_link.STL"/>
+        <mesh filename="meshes/left_ankle_pitch_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -177,7 +177,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_ankle_roll_link.STL"/>
+        <mesh filename="meshes/left_ankle_roll_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -222,7 +222,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_hip_pitch_link.STL"/>
+        <mesh filename="meshes/right_hip_pitch_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -249,7 +249,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_hip_roll_link.STL"/>
+        <mesh filename="meshes/right_hip_roll_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -276,7 +276,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_hip_yaw_link.STL"/>
+        <mesh filename="meshes/right_hip_yaw_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -303,7 +303,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_knee_link.STL"/>
+        <mesh filename="meshes/right_knee_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -330,7 +330,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_ankle_pitch_link.STL"/>
+        <mesh filename="meshes/right_ankle_pitch_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -357,7 +357,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_ankle_roll_link.STL"/>
+        <mesh filename="meshes/right_ankle_roll_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -404,7 +404,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/waist_yaw_custom.STL" scale="0.001 0.001 0.001"/>
+        <mesh filename="meshes/waist_yaw_custom.glb" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -425,7 +425,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/waist_roll_link_rev_1_0.STL"/>
+        <mesh filename="meshes/waist_roll_link_rev_1_0.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -446,7 +446,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/torso_link_with_2dof_head.STL"/>
+        <mesh filename="meshes/torso_link_with_2dof_head.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -480,7 +480,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/logo_link.STL"/>
+        <mesh filename="meshes/logo_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -507,7 +507,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/handle_link.STL" scale="0.001 0.001 0.001"/>
+        <mesh filename="meshes/handle_link.glb" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -529,7 +529,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/head_base_link_with_2dof_head.STL"/>
+        <mesh filename="meshes/head_base_link_with_2dof_head.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -555,7 +555,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/neck_pitch_link_with_2dof_head.STL"/>
+        <mesh filename="meshes/neck_pitch_link_with_2dof_head.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -582,7 +582,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/head_link_with_2dof_head.STL"/>
+        <mesh filename="meshes/head_link_with_2dof_head.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -627,7 +627,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_pitch_link.STL"/>
+        <mesh filename="meshes/left_shoulder_pitch_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -654,7 +654,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_roll_link.STL"/>
+        <mesh filename="meshes/left_shoulder_roll_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -681,7 +681,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_yaw_link.STL"/>
+        <mesh filename="meshes/left_shoulder_yaw_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -708,7 +708,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_elbow_link.STL"/>
+        <mesh filename="meshes/left_elbow_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -742,7 +742,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_wrist_roll_link_5010.STL"/>
+        <mesh filename="meshes/left_wrist_roll_link_5010.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -769,7 +769,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_wrist_pitch_link_5010.STL"/>
+        <mesh filename="meshes/left_wrist_pitch_link_5010.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -796,7 +796,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_wrist_yaw_link_5010.STL"/>
+        <mesh filename="meshes/left_wrist_yaw_link_5010.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -821,7 +821,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_rubber_hand.STL"/>
+        <mesh filename="meshes/left_rubber_hand.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -835,7 +835,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_pitch_link.STL"/>
+        <mesh filename="meshes/right_shoulder_pitch_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -862,7 +862,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_roll_link.STL"/>
+        <mesh filename="meshes/right_shoulder_roll_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -889,7 +889,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_yaw_link.STL"/>
+        <mesh filename="meshes/right_shoulder_yaw_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -916,7 +916,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_elbow_link.STL"/>
+        <mesh filename="meshes/right_elbow_link.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -950,7 +950,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_wrist_roll_link_5010.STL"/>
+        <mesh filename="meshes/right_wrist_roll_link_5010.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -977,7 +977,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_wrist_pitch_link_5010.STL"/>
+        <mesh filename="meshes/right_wrist_pitch_link_5010.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -1004,7 +1004,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_wrist_yaw_link_5010.STL"/>
+        <mesh filename="meshes/right_wrist_yaw_link_5010.glb"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -1029,7 +1029,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_rubber_hand.STL"/>
+        <mesh filename="meshes/right_rubber_hand.glb"/>
       </geometry>
       <material name="white"/>
     </visual>

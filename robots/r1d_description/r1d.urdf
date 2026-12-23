@@ -8,7 +8,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/base_link.STL"/>
+        <mesh filename="meshes/base_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.3098 0.3098 0.3098 1"/>
@@ -30,7 +30,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/Left_Wheel_link.STL"/>
+        <mesh filename="meshes/Left_Wheel_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1"/>
@@ -59,7 +59,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/Right_Wheel_link.STL"/>
+        <mesh filename="meshes/Right_Wheel_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1"/>
@@ -88,7 +88,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/lift_mount_link.STL"/>
+        <mesh filename="meshes/lift_mount_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.898039215686275 0.917647058823529 0.929411764705882 1"/>
@@ -116,7 +116,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/lift_stage1_link.STL"/>
+        <mesh filename="meshes/lift_stage1_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.898039215686275 0.917647058823529 0.929411764705882 1"/>
@@ -145,7 +145,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/lift_stage2_link.STL"/>
+        <mesh filename="meshes/lift_stage2_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.898039215686275 0.917647058823529 0.929411764705882 1"/>
@@ -175,7 +175,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/front_left_caster_Yaw_link.STL"/>
+        <mesh filename="meshes/front_left_caster_Yaw_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1"/>
@@ -203,7 +203,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/front_left_caster_Roll_link.STL"/>
+        <mesh filename="meshes/front_left_caster_Roll_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1"/>
@@ -231,7 +231,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/front_right_caster_Yaw_link.STL"/>
+        <mesh filename="meshes/front_right_caster_Yaw_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1"/>
@@ -259,7 +259,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/front_right_caster_Roll_link.STL"/>
+        <mesh filename="meshes/front_right_caster_Roll_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1"/>
@@ -287,7 +287,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/rear_left_caster_Yaw_link.STL"/>
+        <mesh filename="meshes/rear_left_caster_Yaw_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1"/>
@@ -315,7 +315,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/rear_left_caster_Roll_link.STL"/>
+        <mesh filename="meshes/rear_left_caster_Roll_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1"/>
@@ -343,7 +343,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/rear_right_caster_Yaw_link.STL"/>
+        <mesh filename="meshes/rear_right_caster_Yaw_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1"/>
@@ -371,7 +371,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/rear_right_caster_Roll_link.STL"/>
+        <mesh filename="meshes/rear_right_caster_Roll_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.79216 0.81961 0.93333 1"/>
@@ -407,7 +407,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/pelvis_link.STL"/>
+        <mesh filename="meshes/pelvis_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.898039215686275 0.917647058823529 0.929411764705882 1"/>
@@ -429,7 +429,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/waist_yaw_link.STL"/>
+        <mesh filename="meshes/waist_yaw_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -458,7 +458,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_pitch_Link.STL"/>
+        <mesh filename="meshes/left_shoulder_pitch_Link.glb"/>
       </geometry>
       <material name="dark gray">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -487,7 +487,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_roll_link.STL"/>
+        <mesh filename="meshes/left_shoulder_roll_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -516,7 +516,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_shoulder_yaw_link.STL"/>
+        <mesh filename="meshes/left_shoulder_yaw_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -545,7 +545,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_elbow_link.STL"/>
+        <mesh filename="meshes/left_elbow_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -574,7 +574,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_wrist_roll_link.STL"/>
+        <mesh filename="meshes/left_wrist_roll_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -603,7 +603,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_wrist_pitch_link.STL"/>
+        <mesh filename="meshes/left_wrist_pitch_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -632,7 +632,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/left_wrist_yaw_link.STL"/>
+        <mesh filename="meshes/left_wrist_yaw_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -666,7 +666,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/Dex1_base_link.STL"/>
+        <mesh filename="meshes/Dex1_base_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -695,7 +695,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/Dex1_finger_link_1.STL"/>
+        <mesh filename="meshes/Dex1_finger_link_1.glb"/>
       </geometry>
       <material name="dark gray">
         <color rgba="0.41176 0.41176 0.41176 1"/>
@@ -724,7 +724,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/Dex1_finger_link_2.STL"/>
+        <mesh filename="meshes/Dex1_finger_link_2.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.89804 0.91765 0.92941 1"/>
@@ -751,7 +751,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/Camera.STL"/>
+        <mesh filename="meshes/Camera.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -773,7 +773,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_pitch_Link.STL"/>
+        <mesh filename="meshes/right_shoulder_pitch_Link.glb"/>
       </geometry>
       <material name="dark gray">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -802,7 +802,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_roll_link.STL"/>
+        <mesh filename="meshes/right_shoulder_roll_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -831,7 +831,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_shoulder_yaw_link.STL"/>
+        <mesh filename="meshes/right_shoulder_yaw_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -860,7 +860,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_elbow_link.STL"/>
+        <mesh filename="meshes/right_elbow_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -889,7 +889,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_wrist_roll_link.STL"/>
+        <mesh filename="meshes/right_wrist_roll_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -918,7 +918,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_wrist_pitch_link.STL"/>
+        <mesh filename="meshes/right_wrist_pitch_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -947,7 +947,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/right_wrist_yaw_link.STL"/>
+        <mesh filename="meshes/right_wrist_yaw_link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -981,7 +981,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/Dex1_base_link.STL"/>
+        <mesh filename="meshes/Dex1_base_link.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -1010,7 +1010,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/Dex1_finger_link_1.STL"/>
+        <mesh filename="meshes/Dex1_finger_link_1.glb"/>
       </geometry>
       <material name="dark gray">
         <color rgba="0.41176 0.41176 0.41176 1"/>
@@ -1039,7 +1039,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/Dex1_finger_link_2.STL"/>
+        <mesh filename="meshes/Dex1_finger_link_2.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.89804 0.91765 0.92941 1"/>
@@ -1066,7 +1066,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/Camera.STL"/>
+        <mesh filename="meshes/Camera.glb"/>
       </geometry>
       <material name="silvery">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -1088,7 +1088,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/head_pitch_Link.STL"/>
+        <mesh filename="meshes/head_pitch_Link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -1117,7 +1117,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/head_yaw_Link.STL"/>
+        <mesh filename="meshes/head_yaw_Link.glb"/>
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
