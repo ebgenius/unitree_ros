@@ -321,6 +321,15 @@
         </inertial>
     </link>
  
+    <!-- Tool mounting face: the outer face of link06, where the gripper mounts; z points out -->
+    <link name="tool0"/>
+
+    <joint name="tool0_joint" type="fixed">
+        <origin rpy="0 ${PI/2.0} 0" xyz="0.051 0 0"/>
+        <parent link="link06"/>
+        <child link="tool0"/>
+    </joint>
+
     <xacro:if value="$(arg UnitreeGripper)">
         <joint name="gripperStator" type="fixed">
             <origin rpy="0 0 0" xyz="0.051 0.0 0.0"/>
