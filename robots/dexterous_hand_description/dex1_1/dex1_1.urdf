@@ -111,4 +111,11 @@
     <child link="Camera"/>
     <axis xyz="0 0 0"/>
   </joint>
+  <!-- Tool centre point: on the axis, where the closed fingertips end. z points out of the gripper, the fingers move along y -->
+  <link name="Dex1_tcp"/>
+  <joint name="Dex1_tcp_joint" type="fixed">
+    <origin xyz="0.1433 0 0" rpy="0 1.5707963 0"/>
+    <parent link="Dex1_base_link"/>
+    <child link="Dex1_tcp"/>
+  </joint>
 </robot>
